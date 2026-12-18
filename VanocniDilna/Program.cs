@@ -11,7 +11,9 @@ class Program
         List<string> darky = new List<string>();
         List<double> cena = new List<double>();
         
-        
+        Nacteni(darky);
+        VypisPocet(darky);
+        VypisPocetPocet(darky);
     }
 
 
@@ -42,9 +44,10 @@ class Program
         Console.WriteLine("poradi darku: ");
         for (int i = 0; i < darky.Count; i++)
         {
-            Console.WriteLine((i+1) + "." + darky[i] + "kusu");
+            Console.WriteLine((i+1) + "." + darky[i]);
+            
         }
-        
+        Console.WriteLine();
 
     }
 
