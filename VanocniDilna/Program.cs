@@ -1,4 +1,6 @@
-﻿namespace VanocniDilna;
+﻿using System.Globalization;
+
+namespace VanocniDilna;
 
 class Program
 {
@@ -11,40 +13,49 @@ class Program
         List<string> darky = new List<string>();
         List<double> cena = new List<double>();
         
-        Nacteni(darky);
-        VypisPocet(darky);
+        Nacteni(darky, cena);
+        VypisPocet(darky, cena);
         VypisPocetPocet(darky);
+        
+        Console.ReadLine();
     }
 
 
-    static void Nacteni(List<string> darky)
+    static void Nacteni(List<string> darky, List<double> cena)
     {
-        Console.WriteLine("Jaky darek chces pridat");
-
-        while (true)
+        bool beh = true;
+        while (beh)
         {
-            Console.WriteLine("Darek");
+            Console.WriteLine("Jaky darek chces pridat? (Nech prazdny radek pro ukonceni)");
+            Console.WriteLine("Zadej jeho nazev: ");
             string nazev = Console.ReadLine();
+            
 
             if (nazev == "")
             {
-                break;
+                beh = false;
+                ;
             }
-            
-            darky.Add(nazev);
+            else
+            {
+                Console.WriteLine("Zadej jeho cenu: ");
+                double cenacena = Convert.ToInt32(Console.ReadLine());
+                cena.Add(cenacena);
+                darky.Add(nazev);
+            }
             
         }
         
     }
 
-    static void VypisPocet(List<string> darky)
+    static void VypisPocet(List<string> darky, List<double> cena)
     {
 
         Console.WriteLine();
         Console.WriteLine("poradi darku: ");
         for (int i = 0; i < darky.Count; i++)
         {
-            Console.WriteLine((i+1) + "." + darky[i]);
+            Console.WriteLine((i+1) + "." + darky[i] + " Cena: " + cena[i]);
             
         }
         Console.WriteLine();
@@ -55,6 +66,7 @@ class Program
     {
         Console.WriteLine("Vypis pocet");
         Console.WriteLine("Pocet darku: " + darky.Count);
+        
     }
     
     
