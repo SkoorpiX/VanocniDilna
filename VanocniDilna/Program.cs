@@ -10,10 +10,12 @@ class Program
 
         List<string> darky = new List<string>();
         List<double> cena = new List<double>();
+        
+        
     }
 
 
-    static void Nacteni(List<string> darky, List<double> cena)
+    static void Nacteni(List<string> darky)
     {
         Console.WriteLine("Jaky darek chces pridat");
 
@@ -33,7 +35,7 @@ class Program
         
     }
 
-    static void VypisPocet(List<string> darky, List<double> cena)
+    static void VypisPocet(List<string> darky)
     {
 
         Console.WriteLine();
