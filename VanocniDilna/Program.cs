@@ -37,14 +37,22 @@ class Program
     {
 
         Console.WriteLine();
-        Console.WriteLine("pocet darku: ");
+        Console.WriteLine("poradi darku: ");
         for (int i = 0; i < darky.Count; i++)
         {
-            Console.WriteLine((i+1) + darky[i] + "kusu");
+            Console.WriteLine((i+1) + "." + darky[i] + "kusu");
         }
         
 
     }
+
+    static void VypisPocetPocet(List<string> darky)
+    {
+        Console.WriteLine("Vypis pocet");
+        Console.WriteLine("Pocet darku: " + darky.Count);
+    }
+    
+    
 
     
     
