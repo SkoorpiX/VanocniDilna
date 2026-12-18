@@ -31,7 +31,19 @@ class Program
             
         }
         
+    }
+
+    static void VypisPocet(List<string> darky, List<double> cena)
+    {
+
+        Console.WriteLine();
+        Console.WriteLine("pocet darku: ");
+        for (int i = 0; i < darky.Count; i++)
+        {
+            Console.WriteLine((i+1) + darky[i] + "kusu");
+        }
         
+
     }
 
     
