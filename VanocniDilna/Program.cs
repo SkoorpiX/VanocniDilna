@@ -9,29 +9,36 @@ class Program
 
 
         List<string> darky = new List<string>();
-        List<double> cena = new List<double>();
+        
         
         Nacteni(darky);
         VypisPocet(darky);
         VypisPocetPocet(darky);
+        
+        Console.ReadLine();
     }
 
 
     static void Nacteni(List<string> darky)
     {
-        Console.WriteLine("Jaky darek chces pridat");
-
-        while (true)
+        bool beh = true;
+        while (beh)
         {
-            Console.WriteLine("Darek");
+            Console.WriteLine("Jaky darek chces pridat? (Nech prazdny radek pro ukonceni)");
+            Console.WriteLine("Zadej jeho nazev: ");
             string nazev = Console.ReadLine();
+            
 
             if (nazev == "")
             {
-                break;
+                beh = false;
+                
             }
-            
-            darky.Add(nazev);
+            else
+            {
+               
+                darky.Add(nazev);
+            }
             
         }
         
@@ -55,6 +62,7 @@ class Program
     {
         Console.WriteLine("Vypis pocet");
         Console.WriteLine("Pocet darku: " + darky.Count);
+        
     }
     
     
