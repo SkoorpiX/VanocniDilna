@@ -14,7 +14,7 @@ class Program
         Nacteni(darky);
         VypisPocet(darky);
         VypisPocetPocet(darky);
-        
+
         Console.ReadLine();
     }
 
